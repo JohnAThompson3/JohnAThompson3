@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**JohnAThompson3/JohnAThompson3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m **John A Thompson** — an OSINT & Cybersecurity enthusiast passionate about using open-source intelligence for ethical investigations, data analysis, and automation.
 
-Here are some ideas to get you started:
+- 🔍 **OSINT & Data Discovery** – Mapping digital footprints, analyzing commit histories, and uncovering public data responsibly.  
+- 💻 **Technical Skills** – Python scripting, Git, API integration, and data visualization.  
+- 🛡 **Security Mindset** – Committed to ethical practices in information gathering and privacy protection.  
+- 🌍 **Focus Areas** – GitHub intelligence, account profiling, and automation tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 **Contact me:** [johnathompson1230@gmail.com](mailto:johnathompson1230@gmail.com)
+
+---
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=JohnAThompson3&show_icons=true&theme=default)
